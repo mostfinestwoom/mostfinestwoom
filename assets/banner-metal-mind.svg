@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" role="img" aria-labelledby="t d">
+  <title id="t">MOSTFINESTWOOM</title>
+  <desc id="d">Operación: Metal Mind, archivo 01. Personaje encapuchado con una terminal por rostro. Ingeniería de Software, Arquitectura Backend, Sistemas.</desc>
+  <defs>
+    <clipPath id="left"><path d="M6 6 H616 L584 214 H6 Z"/></clipPath>
+    <clipPath id="right"><path d="M626 6 H844 V214 H594 Z"/></clipPath>
+    <clipPath id="frame"><path d="M6 6 H844 V214 H6 Z"/></clipPath>
+    <clipPath id="shade"><path d="M738 8 C828 18 836 118 812 176 L880 230 H790 C806 150 806 60 738 8 Z"/></clipPath>
+  </defs>
+
+  <rect width="850" height="220" fill="#0D0D0D"/>
+
+  <!-- Viñeta izquierda: verde con halftone (cada fila es una línea punteada) -->
+  <g clip-path="url(#left)" stroke="#2B2E33" stroke-linecap="round" stroke-dasharray="0 10">
+    <rect width="670" height="220" fill="#1E463A" stroke="none"/>
+    <line x1="0" y1="50" x2="670" y2="50" stroke-width="0.8"/>
+    <line x1="0" y1="58" x2="670" y2="58" stroke-width="1.2" stroke-dashoffset="5"/>
+    <line x1="0" y1="66" x2="670" y2="66" stroke-width="1.6"/>
+    <line x1="0" y1="74" x2="670" y2="74" stroke-width="2.1" stroke-dashoffset="5"/>
+    <line x1="0" y1="82" x2="670" y2="82" stroke-width="2.5"/>
+    <line x1="0" y1="90" x2="670" y2="90" stroke-width="2.9" stroke-dashoffset="5"/>
+    <line x1="0" y1="98" x2="670" y2="98" stroke-width="3.3"/>
+    <line x1="0" y1="106" x2="670" y2="106" stroke-width="3.7" stroke-dashoffset="5"/>
+    <line x1="0" y1="114" x2="670" y2="114" stroke-width="4.2"/>
+    <line x1="0" y1="122" x2="670" y2="122" stroke-width="4.6" stroke-dashoffset="5"/>
+    <line x1="0" y1="130" x2="670" y2="130" stroke-width="5.0"/>
+    <line x1="0" y1="138" x2="670" y2="138" stroke-width="5.4" stroke-dashoffset="5"/>
+    <line x1="0" y1="146" x2="670" y2="146" stroke-width="5.8"/>
+    <line x1="0" y1="154" x2="670" y2="154" stroke-width="6.3" stroke-dashoffset="5"/>
+    <line x1="0" y1="162" x2="670" y2="162" stroke-width="6.7"/>
+    <line x1="0" y1="170" x2="670" y2="170" stroke-width="7.1" stroke-dashoffset="5"/>
+    <line x1="0" y1="178" x2="670" y2="178" stroke-width="7.5"/>
+    <line x1="0" y1="186" x2="670" y2="186" stroke-width="7.9" stroke-dashoffset="5"/>
+    <line x1="0" y1="194" x2="670" y2="194" stroke-width="8.4"/>
+    <line x1="0" y1="202" x2="670" y2="202" stroke-width="8.8" stroke-dashoffset="5"/>
+    <line x1="0" y1="210" x2="670" y2="210" stroke-width="9.2"/>
+  </g>
+
+  <!-- Viñeta derecha: ciudad de servidores -->
+  <g clip-path="url(#right)">
+    <rect x="590" width="260" height="220" fill="#7D848D"/>
+    <path fill="#2B2E33" d="M842 100 L938 93 L938 107 Z M828 119 L935 135 L932 148 Z M833 142 L923 175 L918 188 Z M812 154 L904 212 L896 223 Z M808 177 L877 244 L867 253 Z M784 180 L844 270 L832 277 Z M770 199 L806 288 L793 292 Z M748 191 L766 298 L752 300 Z M727 203 L724 300 L710 298 Z M710 187 L683 292 L670 288 Z M686 190 L644 277 L632 270 Z M676 168 L609 253 L599 244 Z M654 161 L580 223 L572 212 Z M654 137 L558 188 L553 175 Z M636 122 L544 148 L541 135 Z M646 100 L538 107 L538 93 Z M636 78 L541 65 L544 52 Z M654 63 L553 25 L558 12 Z M654 39 L572 -12 L580 -23 Z M676 32 L599 -44 L609 -53 Z M686 10 L632 -70 L644 -77 Z M710 13 L670 -88 L683 -92 Z M727 -3 L710 -98 L724 -100 Z M748 9 L752 -100 L766 -98 Z M770 1 L793 -92 L806 -88 Z M784 20 L832 -77 L844 -70 Z M808 23 L867 -53 L877 -44 Z M812 46 L896 -23 L904 -12 Z M833 58 L918 12 L923 25 Z M828 81 L932 52 L935 65 Z"/>
+    <path fill="#2B2E33" stroke="#0D0D0D" stroke-width="3" d="M590 220 V128 H626 V96 H664 V220 Z M812 220 V78 H836 V112 H860 V220 Z"/>
+    <path stroke="#F4B41A" stroke-width="4" d="M632 108 H642 M632 132 H642 M606 142 H614 M606 154 H620 M828 92 H833"/>
+    <path stroke="#D92B2B" stroke-width="4" d="M632 120 H642 M606 166 H612 M838 126 H843"/>
+  </g>
+
+  <!-- Caja de narrador -->
+  <rect x="31" y="25" width="368" height="34" fill="#0D0D0D"/>
+  <rect x="26" y="20" width="368" height="34" fill="#F4B41A" stroke="#0D0D0D" stroke-width="3"/>
+  <text x="40" y="42" font-family="'Courier New', monospace" font-weight="bold" font-size="16" fill="#0D0D0D" textLength="340" lengthAdjust="spacingAndGlyphs">OPERACIÓN: METAL MIND // ARCHIVO 01</text>
+
+  <!-- Título con sombra dura -->
+  <text x="26" y="150" font-family="Impact, 'Arial Black', sans-serif" font-size="84" textLength="528" lengthAdjust="spacingAndGlyphs" transform="translate(5 5)" fill="#0D0D0D" stroke="#0D0D0D" stroke-width="4">MOSTFINESTWOOM</text>
+  <text x="26" y="150" font-family="Impact, 'Arial Black', sans-serif" font-size="84" textLength="528" lengthAdjust="spacingAndGlyphs" fill="#C9CED4">MOSTFINESTWOOM</text>
+
+  <!-- Subtítulo -->
+  <rect x="26" y="168" width="528" height="32" fill="#0D0D0D"/>
+  <rect x="26" y="168" width="8" height="32" fill="#D92B2B"/>
+  <text x="44" y="190" font-family="'Courier New', monospace" font-weight="bold" font-size="15" fill="#F4B41A" textLength="498" lengthAdjust="spacingAndGlyphs">Ingeniería de Software <tspan fill="#D92B2B" stroke="#D92B2B" stroke-width="3">·</tspan> Arquitectura Backend <tspan fill="#D92B2B" stroke="#D92B2B" stroke-width="3">·</tspan> Sistemas</text>
+
+  <!-- Personaje: capucha con terminal por rostro -->
+  <g clip-path="url(#frame)" stroke="#0D0D0D" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#1E463A" d="M586 232 C594 190 632 172 672 162 H804 C842 172 872 190 884 232 Z"/>
+    <path fill="#1E463A" d="M664 178 C636 118 646 22 738 10 C830 22 840 118 812 178 C780 206 696 206 664 178 Z"/>
+    <path clip-path="url(#shade)" d="M730 10 H860 M734 18 H860 M730 26 H860 M734 34 H860 M730 42 H860 M734 50 H860 M730 58 H860 M734 66 H860 M730 74 H860 M734 82 H860 M730 90 H860 M734 98 H860 M730 106 H860 M734 114 H860 M730 122 H860 M734 130 H860 M730 138 H860 M734 146 H860 M730 154 H860 M734 162 H860 M730 170 H860 M734 178 H860 M730 186 H860 M734 194 H860 M730 202 H860 M734 210 H860 M730 218 H860 M734 226 H860" fill="none" stroke-width="4.5" stroke-dasharray="0 8"/>
+    <path fill="#0D0D0D" d="M682 166 C660 110 674 42 738 34 C802 42 816 110 794 166 C774 184 702 184 682 166 Z"/>
+    <path fill="none" stroke-width="3" d="M664 66 C672 44 688 30 706 24 M654 104 C654 94 656 86 658 80 M634 188 C628 198 626 206 626 216 M842 188 C848 198 850 206 850 216"/>
+    <!-- Monitor -->
+    <g transform="rotate(-4 738 108)">
+      <rect x="687" y="60" width="102" height="98" rx="9" fill="#C9CED4"/>
+      <rect x="696" y="69" width="84" height="70" rx="5" fill="#1E463A" stroke-width="4"/>
+      <path fill="none" stroke="#F4B41A" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter" d="M706 78 L722 90 L706 102"/>
+      <path stroke="#D92B2B" stroke-width="9" stroke-linecap="butt" d="M742 98 H770"/>
+      <!-- 01001101 = "M" en ASCII -->
+      <text x="704" y="129" font-family="'Courier New', monospace" font-weight="bold" font-size="16" fill="#C9CED4" stroke="none" textLength="68" lengthAdjust="spacingAndGlyphs">01001101</text>
+      <path stroke-width="3" d="M700 149 H728 M758 149 H759"/>
+      <path stroke="#D92B2B" stroke-width="7" d="M774 149 H774.1"/>
+    </g>
+    <!-- Cordones: cables con conector -->
+    <path fill="none" stroke-width="8" d="M704 172 C698 182 708 188 702 198 M772 172 C778 182 768 188 774 198"/>
+    <path fill="none" stroke="#F4B41A" stroke-width="3.5" d="M704 172 C698 182 708 188 702 198 M772 172 C778 182 768 188 774 198"/>
+    <path fill="#C9CED4" stroke-width="3" d="M695 198 H709 V212 H695 Z M767 198 H781 V212 H767 Z"/>
+  </g>
+</svg>
