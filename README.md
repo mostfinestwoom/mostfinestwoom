@@ -1,52 +1,41 @@
-<img src="assets/banner-metal-mind.svg" width="100%" alt="MOSTFINESTWOOM. Ingeniería de Software, Arquitectura Backend y Sistemas.">
+<div align="center">
+  <img src="assets/prescript-banner.svg" width="100%" alt="@mostfinestwoom. Executing the will of the Prescript.">
+</div>
 
-> **Todo villano tiene un plan. El mío compila.**
+```text
+> INCOMING PRESCRIPT [ID: #09-CADUCEUS]
+> "Traza la arquitectura primero.
+>  Documenta también lo que descartes.
+>  No dejes ningún hilo sin resolver."
+```
 
-Soy estudiante de Ingeniería de Software.<br>
-Desarrollo soluciones backend, herramientas matemáticas y plataformas web.
+<div align="center">
+  <img src="assets/prescript-divider.svg" width="100%" alt="">
+</div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+### `01 // DIRECTIVAS ACTIVAS (REPOSITORIOS)`
 
-## Tracklist de proyectos
+| ID | Módulo / Descripción | Stack tecnológico | Estado |
+| :--- | :--- | :--- | :--- |
+| `[PRC‑01]` | **[HeyUni](https://github.com/mostfinestwoom/HeyUni)**: comunidades académicas entre universidades, con moderación y logros canjeables. API REST probada contra PostgreSQL real. [Probar la demo](https://heyuni.onrender.com) | `C#` `.NET 10` `PostgreSQL` `JavaScript` | `EXECUTING` |
+| `[PRC‑02]` | **[SteamBeta](https://github.com/mostfinestwoom/SteamBeta)**: prototipo de escritorio que validó las reglas y el modelo de datos de HeyUni. | `Java 21` `Spring Boot` `JavaFX` `PostgreSQL` | `VERIFIED` |
+| `[PRC‑03]` | **[VarieSoft](https://github.com/mostfinestwoom/Proyecto-Final-de-Programaci-n-Estructurada)**: inventario, proveedores y ventas para una pyme. Proyecto universitario en equipo. | `C#` `.NET MAUI` `SQLite` | `ARCHIVED` |
 
-### `PISTA 01 // HeyUni`
+<div align="center">
+  <img src="assets/prescript-divider.svg" width="100%" alt="">
+</div>
 
-Plataforma interuniversitaria gamificada.<br>
-**Estado:** en desarrollo activo<br>
-[Ver HeyUni]([URL_AQUI])
+### `02 // EQUIPAMIENTO (TECH STACK)`
 
-### `PISTA 02 // SteamBeta`
+- **Lenguajes:** `Java` `C#` `Python` `SQL`
+- **Backend y datos:** `ASP.NET Core` `Spring Boot` `PostgreSQL`
+- **Herramientas:** `Git` `Maven` `Docker` `GitHub Actions`
+- **Objetivo actual:** estudio Ingeniería de Software y busco prácticas profesionales y proyectos en colaboración.
 
-Prototipo en Java que sentó las bases de HeyUni.<br>
-[Ver SteamBeta]([URL_AQUI])
+<div align="center">
+  <img src="assets/prescript-divider.svg" width="100%" alt="">
+</div>
 
-### `PISTA 03 // HeyAlgb`
-
-Herramienta enfocada en álgebra y métodos numéricos.<br>
-[Ver HeyAlgb]([URL_AQUI])
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## Arsenal técnico
-
-**Lenguajes**
-
-![Java](https://img.shields.io/badge/Java-1E463A?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-1E463A?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1E463A?style=for-the-badge&logo=python&logoColor=white)
-
-**Backend y datos**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2B2E33?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Herramientas**
-
-![Git](https://img.shields.io/badge/Git-F4B41A?style=for-the-badge&logo=git&logoColor=0D0D0D)
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## Contacto
-
-**Estado actual:** abierto a prácticas profesionales y colaboración.
-
-[Portafolio]([URL_AQUI]) | [CV]([URL_AQUI])
+<div align="center">
+  <sub><i>"Siguiendo el viento y las olas. — Gracia del Prescript: +1"</i></sub>
+</div>

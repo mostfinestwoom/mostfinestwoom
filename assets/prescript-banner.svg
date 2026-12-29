@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 220" role="img" aria-labelledby="t d">
+  <title id="t">@mostfinestwoom</title>
+  <desc id="d">Terminal del Índice. Estado: executing the will of the Prescript.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0 H0 V24" fill="none" stroke="#18181B"/>
+    </pattern>
+    <!-- Solo animación: sin CSS, el dibujo queda completo y en reposo -->
+    <style>
+      .arm { animation: swing 2.4s ease-in-out infinite alternate; }
+      .mark { animation: cross 2.4s ease-in-out infinite; }
+      @keyframes swing { from { transform: rotate(-17deg); } to { transform: rotate(17deg); } }
+      @keyframes cross { 0%, 30%, 70%, 100% { opacity: .25; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .arm, .mark { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="850" height="220" fill="#0A0A0A"/>
+  <rect width="850" height="220" fill="url(#grid)"/>
+  <rect x="1" y="1" width="848" height="218" fill="none" stroke="#18181B" stroke-width="2"/>
+
+  <!-- Visor -->
+  <path d="M16 36 V16 H36 M814 16 H834 V36 M834 184 V204 H814 M36 204 H16 V184" fill="none" stroke="#38BDF8" stroke-width="2"/>
+
+  <!-- Sigilo: péndulo entre dos hélices -->
+  <g transform="translate(118 46)" fill="none">
+    <path d="M0 -20 L66 64 L0 148 L-66 64 Z" stroke="#71717A"/>
+    <path d="M0 8 C30 26 30 44 0 62 S-30 98 0 116 M0 8 C-30 26 -30 44 0 62 S30 98 0 116" stroke="#71717A" stroke-width="1.5"/>
+    <path d="M-10 0 H-34 L-46 -12 M10 0 H34 L46 -12 M-14 8 H-28 L-36 0 M14 8 H28 L36 0" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M-36 118 L-39 127 M-19 127 L-20 135 M19 127 L20 135 M36 118 L39 127" stroke="#71717A" stroke-width="1.5"/>
+    <path class="mark" d="M0 126 V138" stroke="#FEF08A" stroke-width="3"/>
+    <g class="arm">
+      <path d="M0 0 V88" stroke="#38BDF8" stroke-width="2"/>
+      <path d="M0 86 L11 101 L0 116 L-11 101 Z" fill="#0A0A0A" stroke="#38BDF8" stroke-width="2.5"/>
+    </g>
+    <circle r="5" fill="#0A0A0A" stroke="#FEF08A" stroke-width="2"/>
+  </g>
+
+  <!-- Terminal -->
+  <g font-family="'Courier New', monospace" font-weight="bold">
+    <text x="224" y="56" font-size="16" fill="#38BDF8" textLength="230" lengthAdjust="spacingAndGlyphs">// INDEX PROXY TERMINAL</text>
+    <text x="222" y="112" font-size="60" fill="#F4F4F5" textLength="560" lengthAdjust="spacingAndGlyphs">@mostfinestwoom</text>
+    <path d="M224 134 H782" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect x="224" y="153" width="11" height="11" fill="#FEF08A"/>
+    <text x="246" y="165" font-size="21" fill="#F4F4F5" textLength="448" lengthAdjust="spacingAndGlyphs">EXECUTING THE WILL OF THE PRESCRIPT</text>
+    <text x="224" y="191" font-size="15" fill="#71717A" textLength="396" lengthAdjust="spacingAndGlyphs">DEVICE: ORACLE CADUCEUS  /  GRACE: ACTIVE</text>
+  </g>
+</svg>
